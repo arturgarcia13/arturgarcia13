@@ -13,7 +13,7 @@ Construo sistemas de IA e modelos de dados com testes, avaliação e resultado m
 - [Auto_Law](https://github.com/arturgarcia13/Auto_Law-LiviaF): agente de atendimento no WhatsApp para um escritório de advocacia
 - [Escala de enfermeiros](https://github.com/arturgarcia13/nurse_schedule): programação por restrições com CP-SAT, noites equilibradas com mínimo provado
 
-<a href="https://viz-data-phi.vercel.app"><img src="da-cota-a-cadeira.gif" alt="Da Cota à Cadeira: de 34,2% de candidatas a 17,9% de eleitas" width="100%"></a>
+
 
 ## Ferramentas
 <p>
